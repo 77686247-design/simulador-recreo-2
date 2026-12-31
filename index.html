@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="simulador">
+
+  <header class="encabezado">
+    <div>
+      <span class="etiqueta">EXPERIENCIA DE APRENDIZAJE INTERACTIVA</span>
+      <h1>Simulador de Decisiones durante el Recreo Escolar</h1>
+      <p>Evalúa tus decisiones frente a situaciones reales del recreo escolar aplicando el código de colores de los residuos.</p>
+    </div>
+
+    <div class="marcador">
+      <span>Puntaje: <strong id="puntaje">0</strong> / 5</span>
+      <button id="reiniciar">Reiniciar</button>
+    </div>
+  </header>
+
+  <section class="leyenda">
+    <div class="color verde">🟢 Verde: Aprovechables</div>
+    <div class="color marron">🟤 Marrón: Orgánicos</div>
+    <div class="color negro">⚫ Negro: No aprovechables</div>
+    <div class="color rojo">🔴 Rojo: Peligrosos</div>
+  </section>
+
+  <div class="progreso">
+    <div id="barra-progreso"></div>
+  </div>
+
+<section class="bienvenida" id="bienvenida">
+
+  <div class="bienvenida-icono">♻️</div>
+
+  <span class="etiqueta">APRENDE Y PON A PRUEBA TUS CONOCIMIENTOS</span>
+
+  <h2>¡Bienvenido al desafío del reciclaje!</h2>
+
+  <p>
+    ¿Sabes dónde depositar correctamente los residuos
+    que generamos durante el recreo escolar?
+    Demuestra tus conocimientos y toma las mejores decisiones.
+  </p>
+
+  <div class="instrucciones">
+    <h3>¿Cómo participar?</h3>
+    <p>✓ Lee atentamente cada situación.</p>
+    <p>✓ Selecciona el tacho correspondiente.</p>
+    <p>✓ Aprende con las explicaciones.</p>
+    <p>✓ Completa las cinco situaciones.</p>
+  </div>
+
+  <div class="meta">
+    <span>📋 5 situaciones</span>
+    <span>🏆 5 puntos posibles</span>
+    <span>⏱️ A tu propio ritmo</span>
+  </div>
+
+  <button id="comenzar">Comenzar actividad →</button>
+
+</section>
+
+  <main class="situacion">
+
+    <div class="parte-superior">
+      <span id="numero-situacion">SITUACIÓN 1 DE 5</span>
+      <span class="decision">TOMA TU DECISIÓN</span>
+    </div>
+
+    <div class="contenido">
+      <div class="imagen-residuo" id="icono">🧴</div>
+
+      <div>
+        <h2 id="titulo-situacion">Botella de agua vacía después de jugar</h2>
+        <p id="descripcion">
+          Terminas de tomar agua durante el recreo y te queda
+          una botella de plástico PET vacía y limpia.
+          ¿En qué tacho la depositas?
+        </p>
+      </div>
+    </div>
+
+    <div class="opciones" id="opciones">
+      <button class="opcion verde" data-color="verde">
+        <span>Tacho Verde</span>
+        <small>Aprovechables</small>
+        <span>♻️</span>
+      </button>
+
+      <button class="opcion marron" data-color="marron">
+        <span>Tacho Marrón</span>
+        <small>Orgánicos</small>
+        <span>🍌</span>
+      </button>
+
+      <button class="opcion negro" data-color="negro">
+        <span>Tacho Negro</span>
+        <small>No aprovechables</small>
+        <span>🗑️</span>
+      </button>
+
+      <button class="opcion rojo" data-color="rojo">
+        <span>Tacho Rojo</span>
+        <small>Peligrosos</small>
+        <span>⚠️</span>
+      </button>
+    </div>
+
+    <div id="retroalimentacion"></div>
+
+  </main>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
